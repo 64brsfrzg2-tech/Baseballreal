@@ -1,0 +1,9 @@
+date,player,odds,model_prob,actual_result,closing_odds
+2026-06-01,Freddie Freeman,-130,0.79,1,-150
+2026-06-01,Steven Kwan,-115,0.76,1,-125
+2026-06-02,Luis Arraez,-145,0.80,0,-160
+2026-06-02,Bobby Witt Jr.,-110,0.73,1,-120
+2026-06-03,Mookie Betts,-135,0.74,0,-130
+2026-06-03,Aaron Judge,-125,0.72,1,-140
+2026-06-04,Jose Ramirez,-120,0.75,1,-135
+2026-06-04,Juan Soto,-115,0.71,0,-110

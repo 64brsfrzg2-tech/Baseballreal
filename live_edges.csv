@@ -1,0 +1,6 @@
+player,team,opponent,prop,book,odds,model_prob,line_risk,clv
+Freddie Freeman,LAD,SF,1+ Hit,DraftKings,-145,0.812,0.31,0.021
+Steven Kwan,CLE,DET,1+ Hit,FanDuel,-130,0.785,0.26,0.018
+Luis Arraez,SD,ARI,1+ Hit,BetMGM,-155,0.803,0.22,0.025
+Bobby Witt Jr.,KC,NYY,1+ Hit,DraftKings,-120,0.742,0.42,0.009
+Mookie Betts,LAD,SF,1+ Hit,FanDuel,-135,0.733,0.51,0.013

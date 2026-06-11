@@ -1,0 +1,6 @@
+model,weight,avg_clv,roi
+Savant,0.25,0.018,0.042
+Monte Carlo,0.20,0.011,0.028
+Poisson,0.15,0.006,0.012
+Logistic Regression,0.25,0.023,0.055
+Bayesian Live,0.15,0.015,0.034
